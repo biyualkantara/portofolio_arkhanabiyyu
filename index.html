@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio ArkhanaBiyyu</title>
+    <!-- Link ke file CSS eksternal (style.css) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk ikon sosial media (opsional, bisa diganti) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- ===== NAVIGATION BAR ===== -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#">ArkhanaBiyyu</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- menu toggle untuk mobile (sederhana, tanpa JS) -->
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO / HOME SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Halo, saya <span class="highlight">Arkhanabiyyu Wahid Assyidik</span></h1>
+                <p>Seorang pengembang web yang berfokus pada front-end dan desain UI/UX, saya masih belajar dan berkembang dalam dunia teknologi.</p>
+                <a href="#projects" class="btn">Lihat Karya</a>
+                <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+            </div>
+            <div class="hero-image">
+                <!-- Gambar profil / ilustrasi (gunakan placeholder jika tidak ada) -->
+                <img src="arkhana.jpeg" alt="ArkhanaBiyyu Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">Tentang Saya</h2>
+        <div class="about-content">
+            <p>Saya adalah seorang pengembang web yang berfokus pada front-end dan desain UI/UX. Saya percaya bahwa kode yang bersih dan desain yang indah dapat bekerja sama untuk menciptakan produk yang luar biasa. Saya terus belajar dan bereksperimen dengan teknologi terbaru.</p>
+            
+            <p>Saat ini saya sedang aktif mempelajari teknologi modern untuk memperluas kemampuan pengembangan full-stack saya:</p>
+            
+            <div class="learning-tech">
+                <span class="tech-badge">Vue.js</span>
+                <span class="tech-badge">PostgreSQL</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">PHP</span>
+                <span class="tech-badge">Docker</span>
+                <span class="tech-badge">Inertia.js</span>
+            </div>
+            
+            <p>Saya tertarik membangun aplikasi web yang responsif, interaktif, dan ramah pengguna. Dengan mempelajari Vue.js dan Inertia.js, saya ingin menciptakan pengalaman front-end yang dinamis, sementara PHP, MySQL, dan PostgreSQL memperkuat kemampuan back-end saya. Docker membantu saya mengelola lingkungan pengembangan yang konsisten.</p>
+            
+            <p>Saya juga senang berkolaborasi dalam tim dan berbagi pengetahuan dengan sesama pengembang.</p>
+        </div>
+    </div>
+</section>
+
+   <!-- ===== SKILLS SECTION ===== -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title">Keahlian & Teknologi</h2>
+        <div class="skills-grid">
+            <!-- Frontend Framework -->
+            <div class="skill-card">
+                <i class="fab fa-vuejs"></i>
+                <h3>Vue.js</h3>
+                <p>Framework progresif untuk membangun UI interaktif dan reactive.</p>
+            </div>
+            
+            <!-- Backend & Database -->
+            <div class="skill-card">
+                <i class="fab fa-php"></i>
+                <h3>PHP</h3>
+                <p>Bahasa pemrograman back-end untuk pengembangan web dinamis.</p>
+            </div>
+            
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>MySQL</h3>
+                <p>Sistem manajemen database relasional yang populer.</p>
+            </div>
+            
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>PostgreSQL</h3>
+                <p>Database objektif-relasional dengan performa tinggi.</p>
+            </div>
+            
+            <!-- Tools & Technologies -->
+            <div class="skill-card">
+                <i class="fab fa-docker"></i>
+                <h3>Docker</h3>
+                <p>Containerization untuk pengembangan dan deployment konsisten.</p>
+            </div>
+            
+            <div class="skill-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Inertia.js</h3>
+                <p>Membangun aplikasi SPA tanpa kompleksitas API.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Proyek Terbaru</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <img src="game.png" alt="Proyek 1">
+                    <div class="project-info">
+                        <h3>Aplikasi Game Bernama Vertex</h3>
+                        <p>Game sederhana memakai Godot Engine dengan mekanisme permainan yang menarik.</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <img src="posyandu.png" alt="Proyek 2">
+                    <div class="project-info">
+                        <h3>Aplikasi eSIP (Sistem Informasi Posyandu)</h3>
+                        <p>Sistem informasi untuk manajemen data posyandu dengan fitur pencatatan dan laporan, dan memudahkan Kader dalam melakukan absensi.</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <img src="Kain.png" alt="Proyek 3">
+                    <div class="project-info">
+                        <h3>Aplikasi Laundry KainKinn</h3>
+                        <p>Sistem manajemen laundry berbasis web dengan fitur pencatatan dan pelaporan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Hubungi Saya</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <p>
+                    <i class="fas fa-envelope"></i> 
+                    <a href="mailto:euro77alkantara@gmail.com" class="contact-link">euro77alkantara@gmail.com</a>
+                </p>
+                <p>
+                    <i class="fas fa-phone-alt"></i> 
+                    <a href="tel:+6289677758898" class="contact-link">+62 896-7775-8898</a>
+                </p>
+                <div class="social-links">
+                    <a href="https://github.com/biyualkantara" target="_blank" rel="noopener noreferrer" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/arkhanabiyyu" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://instagram.com/ailurh0pilee" target="_blank" rel="noopener noreferrer" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://twitter.com/arkhanabiyyu12" target="_blank" rel="noopener noreferrer" title="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contact-form">
+                <input type="text" name="name" placeholder="Nama Anda" required>
+                <input type="email" name="email" placeholder="Email Anda" required>
+                <textarea name="message" rows="5" placeholder="Pesan Anda" required></textarea>
+                <button type="submit" class="btn">Kirim Pesan</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Arkhanabiyyu Wahid Asyidik. All rights reserved.</p>
+        </div>
+    </footer>
+
+        <!-- ===== EMAIL JS SCRIPT ===== -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // INI PUBLIC KEY ANDA (bisa dilihat di dashboard Email.js bagian Account > API Keys)
+            emailjs.init("Rxevpred_VPMcaA87"); // GANTI DENGAN PUBLIC KEY ANDA
+        })();
+    </script>
+    
+    <!-- ===== CUSTOM SCRIPT FOR CONTACT FORM ===== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contact-form');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Tampilkan loading state
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.textContent;
+                    submitBtn.textContent = 'Mengirim...';
+                    submitBtn.disabled = true;
+                    
+                    // Ambil data form - SESUAIKAN DENGAN TEMPLATE ANDA
+                    // Dari screenshot Anda, template menggunakan {{name}}, {{email}}, {{message}}
+                    const formData = {
+                        name: this.querySelector('input[type="text"]').value,
+                        email: this.querySelector('input[type="email"]').value,
+                        message: this.querySelector('textarea').value,
+                        time: new Date().toLocaleString('id-ID')
+                    };
+                    
+                    // KIRIM MENGGUNAKAN SERVICE ID DAN TEMPLATE ID DARI SCREENSHOT ANDA
+                    emailjs.send('service_629nz6e', 'template_72cckxt', formData)
+                        .then(function(response) {
+                            console.log('SUCCESS!', response.status, response.text);
+                            
+                            // Tampilkan notifikasi sukses
+                            showNotification('Pesan berhasil dikirim! Terima kasih telah menghubungi saya.', 'success');
+                            
+                            // Reset form
+                            contactForm.reset();
+                            
+                            // Kembalikan tombol ke keadaan semula
+                            submitBtn.textContent = originalText;
+                            submitBtn.disabled = false;
+                        }, function(error) {
+                            console.log('FAILED...', error);
+                            
+                            // Tampilkan notifikasi error
+                            showNotification('Maaf, pesan gagal dikirim. Silakan coba lagi nanti.', 'error');
+                            
+                            // Kembalikan tombol ke keadaan semula
+                            submitBtn.textContent = originalText;
+                            submitBtn.disabled = false;
+                        });
+                });
+            }
+        });
+        
+        // Fungsi untuk menampilkan notifikasi
+        function showNotification(message, type = 'success') {
+            // Cek apakah sudah ada notifikasi sebelumnya
+            const oldNotif = document.querySelector('.notification');
+            if (oldNotif) oldNotif.remove();
+            
+            // Buat elemen notifikasi
+            const notification = document.createElement('div');
+            notification.className = `notification ${type}`;
+            notification.textContent = message;
+            
+            // Tambahkan ke body
+            document.body.appendChild(notification);
+            
+            // Hapus setelah 3 detik
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.3s ease';
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
